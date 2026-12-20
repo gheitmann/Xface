@@ -1,0 +1,298 @@
+{
+  "skin": "C:\\OpenCode\\Xface\\tree\\skin\\Xface",
+  "blocking": [
+    {
+      "kind": "missing-import",
+      "target": "MesFilms.common.window.xml",
+      "files": [
+        "MesFilms.xml"
+      ]
+    },
+    {
+      "kind": "missing-import",
+      "target": "MesFilms_Visible.xml",
+      "files": [
+        "MesFilms.xml"
+      ]
+    },
+    {
+      "kind": "missing-import",
+      "target": "common.window4.xml",
+      "files": [
+        "mytvtuningdetails.xml"
+      ]
+    },
+    {
+      "kind": "missing-import",
+      "target": "common.window5.xml",
+      "files": [
+        "mytvpriorities.xml"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "kind": "duplicate-id",
+      "id": "1",
+      "files": [
+        "mytvhome.xml",
+        "mytvhomeserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "500",
+      "files": [
+        "mymusicplaylist.xml",
+        "mymusicvideoplaylist.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "510",
+      "files": [
+        "mymusicplayingnow.xml",
+        "mymusicplayingnowanvu.xml",
+        "mymusicplayingnowledvu.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "601",
+      "files": [
+        "mytvscheduler.xml",
+        "mytvschedulerserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "625",
+      "files": [
+        "wizard_tvcard_analog_scan.xml",
+        "wizard_tvcard_atsc_scan.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "2004",
+      "files": [
+        "musicoverlay.xml",
+        "weatheroverlay.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "5001",
+      "files": [
+        "myalarmdetails.xml",
+        "myemulators.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "90478",
+      "files": [
+        "mylyrics - kopie.xml",
+        "mylyrics.xml"
+      ]
+    }
+  ],
+  "unresolved_textures": {
+    "Music0.png": [
+      "MusicMenu.xml"
+    ],
+    "Radio0.png": [
+      "MusicMenu.xml"
+    ],
+    "background3.png": [
+      "myEmulators.xml"
+    ],
+    "bar_hor.png": [
+      "mynumberplace.xml",
+      "mytvFullScreen.xml",
+      "references.xml"
+    ],
+    "bar_vert.png": [
+      "mynumberplace.xml",
+      "references.xml"
+    ],
+    "black.bmp": [
+      "DialogDateTime.xml",
+      "DialogMenu.xml",
+      "DialogMenuBottomRight.xml",
+      "DialogNotify.xml",
+      "DialogSelect2.xml",
+      "DialogTVConflict.xml",
+      "DialogText.xml",
+      "common.dialog.xml",
+      "dialogRating.xml"
+    ],
+    "detailsbg.png": [
+      "movingpictures.details.xml"
+    ],
+    "exit_button_nofocus.png": [
+      "dialogFileStacking.xml"
+    ],
+    "folder_focus.png": [
+      "MesFilmsDetail.xml",
+      "references.xml"
+    ],
+    "grid.png": [
+      "VideoEditorCutScreen.xml",
+      "myLyrics - Kopie.xml",
+      "myLyrics.xml"
+    ],
+    "hover_my recipies.png": [
+      "myrecipes.xml"
+    ],
+    "icon-folder.png": [
+      "myLyrics - Kopie.xml",
+      "myLyrics.xml",
+      "references.xml"
+    ],
+    "mouse_left_horizontal.png": [
+      "references.xml"
+    ],
+    "mouse_left_vertical.png": [
+      "references.xml"
+    ],
+    "mouse_right_horizontal.png": [
+      "references.xml"
+    ],
+    "mouse_right_vertical.png": [
+      "references.xml"
+    ],
+    "music.png": [
+      "MyRadioLastFM.xml"
+    ],
+    "nav_back_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_back_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_favorites_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_favorites_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_forward_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_forward_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_home_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_home_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_refresh_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_refresh_nofocus1.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_url_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_url_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_zoom_in_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_zoom_in_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_zoom_out_focus.png": [
+      "WebBrowser.xml"
+    ],
+    "nav_zoom_out_nofocus.png": [
+      "WebBrowser.xml"
+    ],
+    "osd_back_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_dialog.png": [
+      "TVOSD.xml",
+      "msnosd.xml",
+      "tvmsnosd.xml",
+      "videoOSD.xml"
+    ],
+    "osd_fastforward_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_mute_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_next_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_play_focus.png": [
+      "dialogRating.xml"
+    ],
+    "osd_play_nofocus.png": [
+      "dialogRating.xml"
+    ],
+    "osd_progress_back.png": [
+      "mytvNoSignal.xml",
+      "tvZAPOSD.xml"
+    ],
+    "osd_rewind_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_settings_bookmark_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_stop_focus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "osd_stop_nofocus.png": [
+      "TVOSD.xml",
+      "videoOSD.xml"
+    ],
+    "progress_back1.png": [
+      "mytvhome.xml",
+      "mytvhomeServer.xml"
+    ],
+    "splashscreen.jpg": [
+      "splashscreen.xml"
+    ],
+    "starhalf_horz.png": [
+      "MesFilms.xml"
+    ],
+    "thumbs\\ars_article.png": [
+      "myrss.xml"
+    ],
+    "translucent_background.png": [
+      "dialogFileStacking.xml"
+    ],
+    "weather\\logos\\TWClogo_64px.png": [
+      "myweather.xml"
+    ]
+  },
+  "unknown_fonts": {
+    "mediastream11": [
+      "movingpictures.xml"
+    ]
+  },
+  "counts": {
+    "xml": 223,
+    "window_ids": 172,
+    "fonts": 14,
+    "unresolved_textures": 51,
+    "unknown_fonts": 1,
+    "blocking": 4,
+    "warnings": 8
+  }
+}

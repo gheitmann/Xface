@@ -1,0 +1,8 @@
+SHOT C:\OpenCode\Xface\evidence\x64-Xface-Skin_default.png 445839 rc 0
+SKIN [2026-12-20 23:49:24,490] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Xface using theme Skin default
+ERRORS 1 MISSING 4 LOG_LINES 1420
+ERR [2026-12-20 23:49:28,093] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 23:49:29,100] [Log    ] [21       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 23:49:36,635] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:49:44,538] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 23:50:00,011] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

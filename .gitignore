@@ -1,0 +1,4 @@
+dist/*.mpe1
+dist/*.mpe1.sha256
+dist/*.tmp
+*.audit_bak

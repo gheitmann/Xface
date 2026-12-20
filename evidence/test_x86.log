@@ -1,0 +1,8 @@
+SHOT C:\OpenCode\Xface\evidence\x86-Xface-Skin_default.png 457712 rc 0
+SKIN [2026-12-20 23:51:53,624] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Xface using theme Skin default
+ERRORS 3 MISSING 2 LOG_LINES 1519
+ERR [2026-12-20 23:51:55,840] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MediaPortal.Dialogs.StandardKeyboard Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt. Dialogs    bei
+ERR [2026-12-20 23:51:58,551] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei "C:\OpenCode\runtime-test-x86\data\MPlayer_GUIPlugin.xml" konnte nicht gefunden 
+ERR [2026-12-20 23:51:58,576] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 23:52:07,521] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:53:00,006] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
