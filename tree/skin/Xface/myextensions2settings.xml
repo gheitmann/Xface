@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- Extension settings (window 803) for the MediaPortal 1.39 Titan skin, 1920x1080. -->
+<window>
+  <id>803</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:#currentmodule</define>
+  <controls>
+    <control>
+      <description>BACKGROUND</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1366</width>
+      <height>768</height>
+      <texture>background.png</texture>
+      <shouldCache>true</shouldCache>
+    </control>
+    <control>
+      <description>VIEWPORT</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>7</posX>
+      <posY>103</posY>
+      <width>1354</width>
+      <height>638</height>
+      <texture>panel_tv.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>47</posX>
+      <posY>24</posY>
+      <width>43</width>
+      <height>43</height>
+      <texture>icon_plugin.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <import>common.time.xml</import>
+
+    <!-- Settings list -->
+    <control>
+      <description>Settings list</description>
+      <type>facadeview</type>
+      <id>50</id>
+      <control>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <id>50</id>
+        <posX>530</posX>
+        <posY>235</posY>
+        <width>792</width>
+        <height>498</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <scrollOffset>1</scrollOffset>
+        <textXOff>36</textXOff>
+        <textXOff2>704</textXOff2>
+        <dimColor>ffffffff</dimColor>
+        <textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <spinPosX>1301</spinPosX>
+        <spinPosY>711</spinPosY>
+      </control>
+    </control>
+
+    <!-- Description of the selected setting -->
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>86</posX>
+      <posY>199</posY>
+      <width>384</width>
+      <label>#MPEI.Translation.Description.Label</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selection.Description,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>textboxscrollup</type>
+      <posX>86</posX>
+      <posY>235</posY>
+      <width>398</width>
+      <height>441</height>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#MPE.Selection.Description</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <!-- Hidden action menu -->
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <dimColor>00ffffff</dimColor>
+      <buttonX>-460</buttonX>
+      <buttonY>110</buttonY>
+      <buttonwidth>355</buttonwidth>
+      <buttonheight>768</buttonheight>
+      <control>
+        <type>image</type>
+        <id>1</id>
+        <width>1366</width>
+        <height>768</height>
+        <texture>semi_trans_back_hidden_menu.png</texture>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="450">visible</animation>
+        <animation effect="fade" time="400">hidden</animation>
+      </control>
+      <control>
+        <type>image</type>
+        <id>1</id>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>435</width>
+        <height>764</height>
+        <texture>menu_bg.png</texture>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+      </control>
+      <control>
+        <description>Menu label</description>
+        <type>label</type>
+        <id>1</id>
+        <posX>83</posX>
+        <posY>71</posY>
+        <label>#header.label</label>
+        <font>fontB16</font>
+        <textcolor>393939</textcolor>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+        <animation effect="fade" time="0">WindowClose</animation>
+        <animation effect="slide" start="-150,0" time="100">visible</animation>
+        <animation effect="fade" time="50">visible</animation>
+        <animation effect="fade" time="0">hidden</animation>
+        <posX>38</posX>
+        <posY>110</posY>
+        <layout>StackLayout(0, Vertical, true)</layout>
+        <control>
+          <description>Sections</description>
+          <type>button</type>
+          <id>2</id>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <width>355</width>
+          <height>49</height>
+          <textXOff>44</textXOff>
+          <textYOff>11</textYOff>
+          <label>#MPEI.Translation.Sections.Label</label>
+          <onleft>2</onleft>
+          <onright>50</onright>
+          <onup>3</onup>
+          <ondown>3</ondown>
+        </control>
+        <control>
+          <description>Restore Defaults</description>
+          <type>button</type>
+          <id>3</id>
+          <textureFocus>hiddenmenu_item_selected.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <width>355</width>
+          <height>49</height>
+          <textXOff>44</textXOff>
+          <textYOff>11</textYOff>
+          <label>#MPEI.Translation.RestoreDefaults.Label</label>
+          <onleft>3</onleft>
+          <onright>50</onright>
+          <onup>2</onup>
+          <ondown>2</ondown>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

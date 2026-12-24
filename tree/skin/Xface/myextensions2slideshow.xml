@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- Extension screenshot slideshow (window 802) for the MediaPortal 1.39 Titan skin, 1920x1080. -->
+<window>
+  <id>802</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>true</disabletopbar>
+  <controls>
+    <control>
+      <description>BACKGROUND</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1366</width>
+      <height>768</height>
+      <texture>blue.png</texture>
+    </control>
+    <control>
+      <id>0</id>
+      <description>bar image</description>
+      <type>image</type>
+      <posX>34</posX>
+      <posY>43</posY>
+      <width>1298</width>
+      <height>98</height>
+      <texture>calibration_bar.png</texture>
+    </control>
+    <control>
+      <id>10</id>
+      <description>row 1 label</description>
+      <type>label</type>
+      <posX>132</posX>
+      <posY>73</posY>
+      <font>TitanLight16</font>
+      <textcolor>ffffffff</textcolor>
+      <align>LEFT</align>
+      <label>-</label>
+    </control>
+    <control>
+      <id>11</id>
+      <description>row 2 label</description>
+      <type>label</type>
+      <posX>1138</posX>
+      <posY>73</posY>
+      <font>TitanLight16</font>
+      <textcolor>ffffffff</textcolor>
+      <align>LEFT</align>
+      <label>-</label>
+    </control>
+    <control>
+      <id>12</id>
+      <description>row 2 extra label</description>
+      <type>label</type>
+      <posX>854</posX>
+      <posY>73</posY>
+      <font>TitanLight16</font>
+      <textcolor>ffffffff</textcolor>
+      <align>LEFT</align>
+      <label>-</label>
+    </control>
+    <control>
+      <id>0</id>
+      <type>progress</type>
+      <posX>6</posX>
+      <posY>5</posY>
+      <width>222</width>
+      <height>15</height>
+      <label>#Social.DownloadProgress</label>
+    </control>
+  </controls>
+</window>

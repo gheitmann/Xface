@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- Extension information (window 804) for the MediaPortal 1.39 Titan skin, 1920x1080. -->
+<window>
+  <id>804</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:#MPE.Selected.Name</define>
+  <controls>
+    <control>
+      <description>BACKGROUND</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1366</width>
+      <height>768</height>
+      <texture>background.png</texture>
+      <shouldCache>true</shouldCache>
+    </control>
+    <control>
+      <description>VIEWPORT</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>7</posX>
+      <posY>103</posY>
+      <width>1354</width>
+      <height>638</height>
+      <texture>panel_tv.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>47</posX>
+      <posY>24</posY>
+      <width>43</width>
+      <height>43</height>
+      <texture>icon_plugin.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <import>common.time.xml</import>
+
+    <!-- Action buttons -->
+    <control>
+      <description>Action Buttons</description>
+      <type>group</type>
+      <posX>53</posX>
+      <posY>142</posY>
+      <layout>StackLayout(10, Vertical, true)</layout>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <control>
+        <id>2</id>
+        <description>Install</description>
+        <type>button</type>
+        <visible>!string.equals(#MPE.Selected.isinstalled,true)</visible>
+        <label>#MPEI.Translation.Install.Label</label>
+        <onright>2</onright>
+        <ondown>3</ondown>
+        <onup>9</onup>
+      </control>
+      <control>
+        <id>3</id>
+        <description>UnInstall</description>
+        <type>button</type>
+        <visible>string.equals(#MPE.Selected.isinstalled,true)</visible>
+        <label>#MPEI.Translation.Uninstall.Label</label>
+        <onright>3</onright>
+        <ondown>4</ondown>
+        <onup>2</onup>
+      </control>
+      <control>
+        <id>4</id>
+        <description>Update</description>
+        <type>button</type>
+        <visible>string.equals(#MPE.Selected.haveupdate,true)</visible>
+        <label>#MPEI.Translation.Update.Label</label>
+        <onright>4</onright>
+        <ondown>5</ondown>
+        <onup>3</onup>
+      </control>
+      <control>
+        <id>5</id>
+        <description>Disable</description>
+        <type>button</type>
+        <visible>string.equals(#MPE.Selected.IsEnabled,true)</visible>
+        <label>#MPEI.Translation.Disable.Label</label>
+        <onright>5</onright>
+        <ondown>6</ondown>
+        <onup>4</onup>
+      </control>
+      <control>
+        <id>6</id>
+        <description>Enable</description>
+        <type>button</type>
+        <visible>string.equals(#MPE.Selected.IsDisabled,true)</visible>
+        <label>#MPEI.Translation.Enable.Label</label>
+        <onright>6</onright>
+        <ondown>7</ondown>
+        <onup>5</onup>
+      </control>
+      <control>
+        <id>7</id>
+        <description>Settings</description>
+        <type>button</type>
+        <visible>string.equals(#MPE.Selected.HaveSettings,true)</visible>
+        <label>#MPEI.Translation.Settings.Label</label>
+        <onright>7</onright>
+        <ondown>8</ondown>
+        <onup>6</onup>
+      </control>
+      <control>
+        <id>8</id>
+        <description>Change Log</description>
+        <type>button</type>
+        <label>#MPEI.Translation.ChangeLog.Label</label>
+        <onright>8</onright>
+        <ondown>9</ondown>
+        <onup>7</onup>
+        <visible>!string.equals(#MPE.View.Name,#MPEI.Translation.MPOnlineExtensions.Label)</visible>
+      </control>
+      <control>
+        <id>9</id>
+        <description>Screenshots</description>
+        <type>button</type>
+        <label>#MPEI.Translation.Screenshots.Label</label>
+        <onright>9</onright>
+        <ondown>2</ondown>
+        <onup>8</onup>
+        <visible>string.equals(#MPE.Selected.HaveScreenShots,true)</visible>
+      </control>
+    </control>
+
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>1138</posX>
+      <posY>171</posY>
+      <width>178</width>
+      <height>178</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#MPE.Selected.Icon</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>186</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.Version.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>591</posX>
+      <posY>186</posY>
+      <width>455</width>
+      <label>v#MPE.Selected.Version</label>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>218</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.Author.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>591</posX>
+      <posY>218</posY>
+      <width>406</width>
+      <label>#MPE.Selected.Author</label>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>250</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.ReleaseDate.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>591</posX>
+      <posY>250</posY>
+      <width>457</width>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#MPE.Selected.ReleaseDate</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>282</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.Status.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>591</posX>
+      <posY>282</posY>
+      <width>457</width>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#(iif(eq(#MPE.Selected.Status,' '),'N/A','#MPE.Selected.Status'))</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Status,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>314</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.Hits.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>591</posX>
+      <posY>314</posY>
+      <width>457</width>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#(iif(eq(#MPE.Selected.Hits,' '),'N/A','#MPE.Selected.Hits'))</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Hits,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>346</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.Compatibility.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>591</posX>
+      <posY>346</posY>
+      <width>457</width>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#(iif(eq(#MPE.Selected.CompatibleVersions,' '),'N/A','v#MPE.Selected.CompatibleVersions'))</label>
+      <scrollStartDelaySec>5</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.CompatibleVersions,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>434</posX>
+      <posY>378</posY>
+      <width>265</width>
+      <label>#MPEI.Translation.Rating.Label:</label>
+      <textcolor>ff85cffe</textcolor>
+      <font>TitanLight12</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Rating,)</visible>
+    </control>
+    <!-- Rating bar: #MPE.Selected.Rating holds half stars on a 0-10 scale, so ten
+         Titan stars (starblack/starblue) draw one star per half point. -->
+    <control>
+      <type>imagelist</type>
+      <description>Rating</description>
+      <id>0</id>
+      <posX>591</posX>
+      <posY>380</posY>
+      <width>228</width>
+      <height>19</height>
+      <textureWidth>23</textureWidth>
+      <textureHeight>19</textureHeight>
+      <subitems>
+        <subitem>starblack.png</subitem>
+        <subitem>starblue.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#(cint(#MPE.Selected.Rating))</percentage>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Rating,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>fadelabel</type>
+      <posX>832</posX>
+      <posY>378</posY>
+      <width>457</width>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#(div(cint(#MPE.Selected.Rating), cflt(2)))     #(string.format('({0:#,0} #MPEI.Translation.Votes.Label)',cint(#MPE.Selected.Votes)))</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Rating,)</visible>
+    </control>
+    <control>
+      <id>0</id>
+      <type>textboxscrollup</type>
+      <posX>434</posX>
+      <posY>445</posY>
+      <width>655</width>
+      <height>284</height>
+      <font>TitanLight12</font>
+      <textcolor>lightgray</textcolor>
+      <label>#MPE.Selected.Description</label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <description>Image Tags</description>
+      <type>group</type>
+      <posX>968</posX>
+      <posY>206</posY>
+      <dimColor>FFffffff</dimColor>
+      <layout>StackLayout(6, Horizontal, true)</layout>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="100">WindowClose</animation>
+      <control>
+        <id>0</id>
+        <type>image</type>
+        <width>46</width>
+        <height>11</height>
+        <visible>string.contains(#MPE.Selected.JustAded,true)</visible>
+        <texture>status_new.png</texture>
+      </control>
+      <control>
+        <id>0</id>
+        <type>image</type>
+        <width>66</width>
+        <height>11</height>
+        <visible>string.contains(#MPE.Selected.DeveloperPick,true)</visible>
+        <texture>status_editorpick.png</texture>
+      </control>
+    </control>
+  </controls>
+</window>

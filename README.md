@@ -8,12 +8,22 @@ skins.
 
 | Item | Value |
 |---|---|
-| Package | `Xface-1.0.1.999-MP139.mpe1`, 22,213,545 bytes, 1,163 files |
-| SHA-256 | `b4a3d18a8a395c1375a1e218aa445f234deef4315f01e0cec5be372c5b2acb6c` |
-| Version | 1.0.1.999 |
+| Package | `Xface-1.0.2.0-MP139.mpe1`, 37,770,956 bytes, 1,769 files |
+| SHA-256 | `dcd244eb5763da196b13848865ddd4d053eac5d085e9206ab91dd4951162ad21` |
+| Version | 1.0.2.0 |
 | Source | Original Xface 1.9 NSIS installer (link_id=58) |
-| Static audit | 227 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts |
-| Client test | x64 and x86: `Main: Skin is Xface using theme Skin default`; Basic Home renders full Xface dashboard (top control bar, clock/date, TV category, 3D icons, detail submenu) |
+| Static audit | 212 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by Xface, no runtime skin error) |
+| Client test | x64 and x86: `Main: Skin is Xface using theme Skin default`; Basic Home renders full Xface dashboard (top control bar, clock/date, TV category, 3D icons, detail submenu); P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
+
+## Plugin layout ownership (1.0.2.0)
+
+The plugin layouts and media that plugin packages used to install under
+`%Skin%\Xface` are now part of the skin package: 606 missing payload files were
+taken from the plugin packages (no files invented), and `TVSeries.xml` received
+the plugins' invisible compatibility stub controls. Four plugin packages still
+log missing control ids against Xface's own older layouts (MovingPictures,
+MP-TVSeries, MyPrograms, ShowTimes) and keep their own layouts until the Xface
+layouts define those controls.
 
 ## Port changes
 
