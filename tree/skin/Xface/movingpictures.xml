@@ -1023,5 +1023,175 @@ multiple view modes.
       <animation effect="fade" time="200">WindowOpen</animation>
       <animation effect="fade" time="200">WindowClose</animation>
     </control>
+  <control>
+        <description>compatibility stub: textToggleButton</description>
+        <type>button</type>
+        <id>7</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
+  <control>
+        <description>compatibility stub: movieBackdropControl2</description>
+        <type>image</type>
+        <id>11</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <texture>-</texture>
+      </control>
+  <control>
+        <description>compatibility stub: loadingImage</description>
+        <type>image</type>
+        <id>12</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <texture>-</texture>
+      </control>
+  <control>
+        <description>compatibility stub: workingAnimation</description>
+        <type>animation</type>
+        <id>13</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textures>common.waiting.1.png</textures>
+        <Duration>0:0:01.5</Duration>
+      </control>
+  <control>
+        <description>compatibility stub: sortMenuButton</description>
+        <type>button</type>
+        <id>14</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
+  <control>
+        <description>compatibility stub: toggleParentalControlsButton</description>
+        <type>button</type>
+        <id>15</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
+  <control>
+        <description>compatibility stub: parentalControlsIndicator</description>
+        <type>image</type>
+        <id>16</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <texture>-</texture>
+      </control>
+  <control>
+        <description>compatibility stub: filteringIndicator</description>
+        <type>image</type>
+        <id>17</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <texture>-</texture>
+      </control>
+  <control>
+        <description>compatibility stub: movieStartIndicator</description>
+        <type>image</type>
+        <id>18</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <texture>-</texture>
+      </control>
+  <control>
+        <description>compatibility stub: searchButton</description>
+        <type>button</type>
+        <id>19</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
+  <control>
+        <description>compatibility stub: scanNewMoviesButton</description>
+        <type>button</type>
+        <id>20</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
+  <control>
+        <description>compatibility stub: categoriesFacade</description>
+        <type>facadeview</type>
+        <id>51</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <control>
+          <description>compatibility stub view</description>
+          <type>listcontrol</type>
+          <id>51</id>
+          <onleft>51</onleft>
+          <onright>51</onright>
+          <onup>51</onup>
+          <ondown>51</ondown>
+        </control>
+      </control>
+  <control>
+        <description>compatibility stub: settingsButton</description>
+        <type>button</type>
+        <id>5</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
   </controls>
 </window>

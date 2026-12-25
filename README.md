@@ -8,9 +8,9 @@ skins.
 
 | Item | Value |
 |---|---|
-| Package | `Xface-1.0.2.2-MP139.mpe1`, 37,771,015 bytes, 1,769 files |
-| SHA-256 | `0e06cd036298d9ea4c11daf445ce0c0f9cc365c24b5b638007f92bd533b5a1f7` |
-| Version | 1.0.2.2 |
+| Package | `Xface-1.0.2.3-MP139.mpe1`, 37,771,435 bytes, 1,769 files |
+| SHA-256 | `7fed48e2521bdbc6cb34777567de9504bb253836ae253ffa01502da366cfd68d` |
+| Version | 1.0.2.3 |
 | Source | Original Xface 1.9 NSIS installer (link_id=58) |
 | Static audit | 212 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by Xface, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is Xface using theme Skin default`; Basic Home renders full Xface dashboard (top control bar, clock/date, TV category, 3D icons, detail submenu); P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
@@ -20,10 +20,19 @@ skins.
 The plugin layouts and media that plugin packages used to install under
 `%Skin%\Xface` are now part of the skin package: 606 missing payload files were
 taken from the plugin packages (no files invented), and `TVSeries.xml` received
-the plugins' invisible compatibility stub controls. Four plugin packages still
-log missing control ids against Xface's own older layouts (MovingPictures,
-MP-TVSeries, MyPrograms, ShowTimes) and keep their own layouts until the Xface
-layouts define those controls.
+the plugins' invisible compatibility stub controls. Only one plugin package still logs missing control ids against Xface's own
+older layout (ShowTimes) and keeps its own layout until the Xface layout defines
+those controls.
+
+1.0.2.3 installs the MovingPictures compatibility stub controls that the
+plugin layout defines into `movingpictures.xml` (ids 5 settingsButton, 7
+textToggleButton, 11 movieBackdropControl2, 12 loadingImage, 13 workingAnimation,
+14 sortMenuButton, 15 toggleParentalControlsButton, 16 parentalControlsIndicator,
+17 filteringIndicator, 18 movieStartIndicator, 19 searchButton, 20
+scanNewMoviesButton, 51 categoriesFacade); MovingPictures no longer logs missing
+control ids for Xface. P4 sweep after standalone install into both portable
+clients: MovingPictures window 96742 opens on x64 and x86, 0 missing controls,
+0 skin errors.
 
 1.0.2.2: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Xface. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 
@@ -50,6 +59,6 @@ MovingPictures, MyPrograms, ShowTimes.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Xface-1.0.2.2-MP139.mpe1`, then select **Xface** in the skin settings.
+`Xface-1.0.2.3-MP139.mpe1`, then select **Xface** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
