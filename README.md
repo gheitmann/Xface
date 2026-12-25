@@ -8,9 +8,9 @@ skins.
 
 | Item | Value |
 |---|---|
-| Package | `Xface-1.0.2.1-MP139.mpe1`, 37,770,903 bytes, 1,769 files |
-| SHA-256 | `1c895a41e108ea38d2bbad80c1b50815e3527e777966f0a7a9c2327fd56b337c` |
-| Version | 1.0.2.1 |
+| Package | `Xface-1.0.2.2-MP139.mpe1`, 37,771,015 bytes, 1,769 files |
+| SHA-256 | `0e06cd036298d9ea4c11daf445ce0c0f9cc365c24b5b638007f92bd533b5a1f7` |
+| Version | 1.0.2.2 |
 | Source | Original Xface 1.9 NSIS installer (link_id=58) |
 | Static audit | 212 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by Xface, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is Xface using theme Skin default`; Basic Home renders full Xface dashboard (top control bar, clock/date, TV category, 3D icons, detail submenu); P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
@@ -24,6 +24,8 @@ the plugins' invisible compatibility stub controls. Four plugin packages still
 log missing control ids against Xface's own older layouts (MovingPictures,
 MP-TVSeries, MyPrograms, ShowTimes) and keep their own layouts until the Xface
 layouts define those controls.
+
+1.0.2.2: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Xface. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 
 1.0.2.1 installs the adopted compatibility stub layout for `TVSeries.xml`
 (1.0.2.0 still carried the pre-stub member); MP-TVSeries no longer logs missing
@@ -48,6 +50,6 @@ MovingPictures, MyPrograms, ShowTimes.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Xface-1.0.2.1-MP139.mpe1`, then select **Xface** in the skin settings.
+`Xface-1.0.2.2-MP139.mpe1`, then select **Xface** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

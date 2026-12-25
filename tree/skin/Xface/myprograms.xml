@@ -44,7 +44,7 @@
         <animation effect="slide" time="450" start="-300,0">visible</animation>
         <control>
         <description>View-As</description>
-        <type>button</type>
+        <type>menubutton</type>
         <id>2</id>
         <label>100</label>
         <onright>50</onright>
@@ -52,16 +52,16 @@
       </control>
       <control>
         <description>Switch View</description>
-        <type>button</type>
-        <id>4</id>
+        <type>menubutton</type>
+        <id>5</id>
         <label>457</label>
         <onright>50</onright>
-        <ondown>3</ondown>
+        <ondown>4</ondown>
       </control>
       <control>
         <description>Refresh</description>
         <type>button</type>
-        <id>3</id>
+        <id>4</id>
         <label>184</label>
         <onright>50</onright>
         <ondown>99</ondown>
@@ -133,5 +133,15 @@
       <font>font14</font>
       <visible>facadeview.list</visible>
     </control>
+  <control>
+    <description>compat stub sort</description>
+    <type>sortbutton</type>
+    <id>3</id>
+    <posX>0</posX>
+    <posY>0</posY>
+    <width>1</width>
+    <height>1</height>
+    <visible>no</visible>
+  </control>
   </controls>
 </window>
