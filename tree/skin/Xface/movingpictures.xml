@@ -144,6 +144,7 @@ multiple view modes.
       <dimColor>00ffffff</dimColor>
       <control>
         <type>image</type>
+        <id>0</id>
         <posX>1002</posX>
         <posY>0</posY>
          <width>367</width>
@@ -342,6 +343,7 @@ multiple view modes.
     <control>
       <description>Directors Label Shadow</description>
       <type>label</type>
+      <id>0</id>
       <label>Director</label>
       <posX>309</posX>
       <posY>321</posY>
@@ -352,6 +354,7 @@ multiple view modes.
     <control>
       <description>Directors Label</description>
       <type>label</type>
+      <id>0</id>
       <label>Director</label>
       <posX>308</posX>
       <posY>320</posY>
@@ -362,6 +365,7 @@ multiple view modes.
     <control>
       <description>Directors Shadow</description>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.directors</label>
       <posX>309</posX>
       <posY>341</posY>
@@ -373,6 +377,7 @@ multiple view modes.
     <control>
       <description>Directors</description>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.directors</label>
       <posX>308</posX>
       <posY>340</posY>
@@ -385,6 +390,7 @@ multiple view modes.
     <control>
       <description>Writers Label Shadow</description>
       <type>label</type>
+      <id>0</id>
       <label>Writer</label>
       <posX>509</posX>
       <posY>321</posY>
@@ -395,6 +401,7 @@ multiple view modes.
     <control>
       <description>Writers Label</description>
       <type>label</type>
+      <id>0</id>
       <label>Writer</label>
       <posX>508</posX>
       <posY>320</posY>
@@ -405,6 +412,7 @@ multiple view modes.
     <control>
       <description>Writers Shadow</description>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.writers</label>
       <posX>509</posX>
       <posY>341</posY>
@@ -416,6 +424,7 @@ multiple view modes.
     <control>
       <description>Writers</description>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.writers</label>
       <posX>508</posX>
       <posY>340</posY>
@@ -485,6 +494,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>STAR RATING:</label>
       <posX>750</posX>
       <posY>630</posY>
@@ -515,6 +525,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.score / 10</label>
       <posX>920</posX>
       <posY>650</posY>
@@ -640,6 +651,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.genres</label>
       <posX>410</posX>
       <posY>305</posY>
@@ -650,6 +662,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.year</label>
       <posX>410</posX>
       <posY>325</posY>
@@ -660,6 +673,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.runtime min</label>
       <posX>410</posX>
       <posY>345</posY>
@@ -670,6 +684,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>Rated #MovingPictures.SelectedMovie.certification</label>
       <posX>410</posX>
       <posY>365</posY>
@@ -680,6 +695,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>STAR RATING:</label>
       <posX>410</posX>
       <posY>425</posY>
@@ -710,6 +726,7 @@ multiple view modes.
 
     <control>
       <type>label</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.score / 10</label>
       <posX>580</posX>
       <posY>445</posY>
@@ -733,6 +750,7 @@ multiple view modes.
 
     <control>
       <type>textbox</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.directors</label>
       <posX>875</posX>
       <posY>305</posY>
@@ -756,6 +774,7 @@ multiple view modes.
 
     <control>
       <type>textbox</type>
+      <id>0</id>
       <label>#MovingPictures.SelectedMovie.writers</label>
       <posX>875</posX>
       <posY>395</posY>
@@ -774,6 +793,7 @@ multiple view modes.
     <import>movingpictures.overlay.xml</import>
      <control>
       <type>image</type>
+      <id>0</id>
       <posY>-20</posY>
       <height>80</height>
       <width>1366</width>
@@ -782,6 +802,7 @@ multiple view modes.
     </control>
      <control>
 				<type>image</type>
+				<id>0</id>
 				<posX>423</posX>
 				<posY>8</posY>
 				<height>48</height>
@@ -791,6 +812,7 @@ multiple view modes.
     </control>
     <control>
 				<type>image</type>
+				<id>0</id>
 				<posX>568</posX>
 				<posY>14</posY>
 				<height>37</height>
@@ -800,6 +822,7 @@ multiple view modes.
     </control>
     <control>
 				<type>image</type>
+				<id>0</id>
 				<posX>651</posX>
       			<posY>0</posY>
       			<width>64</width>
@@ -989,6 +1012,7 @@ multiple view modes.
     </control>
     <control>
       <type>image</type>
+      <id>0</id>
       <posX>1250</posX>
       <posY>15</posY>
       <width>35</width>
@@ -1183,6 +1207,20 @@ multiple view modes.
         <description>compatibility stub: settingsButton</description>
         <type>button</type>
         <id>5</id>
+        <posX>-10</posX>
+        <posY>-10</posY>
+        <width>1</width>
+        <height>1</height>
+        <visible>no</visible>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <label></label>
+        <textcolor>ffffffff</textcolor>
+      </control>
+  <control>
+        <description>compatibility stub: filterButton</description>
+        <type>button</type>
+        <id>4</id>
         <posX>-10</posX>
         <posY>-10</posY>
         <width>1</width>
