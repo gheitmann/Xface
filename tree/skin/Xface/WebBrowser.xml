@@ -158,7 +158,7 @@
     </control>
     <control>
       <description>progress control</description>
-      <type>progress</type>
+      <type>button</type>
       <id>8</id>
       <posX>1119</posX>
       <posY>736</posY>
