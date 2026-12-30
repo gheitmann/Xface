@@ -25,7 +25,7 @@
       <posY>32</posY>
       <width>1366</width>
       <height>768</height>
-      <texture>general_overlay.png</texture>
+      texturegeneral_overlay.pnggeneral_overlay.png
     </control>
     <control>
       <type>textbox</type>

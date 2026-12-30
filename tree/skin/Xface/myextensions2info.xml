@@ -25,7 +25,7 @@
       <posY>103</posY>
       <width>1354</width>
       <height>638</height>
-      <texture>panel_tv.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -154,7 +154,7 @@
       <width>265</width>
       <label>#MPEI.Translation.Version.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
     </control>
@@ -165,7 +165,7 @@
       <posY>186</posY>
       <width>455</width>
       <label>v#MPE.Selected.Version</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
@@ -178,7 +178,7 @@
       <width>265</width>
       <label>#MPEI.Translation.Author.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
     </control>
@@ -189,7 +189,7 @@
       <posY>218</posY>
       <width>406</width>
       <label>#MPE.Selected.Author</label>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
@@ -202,7 +202,7 @@
       <width>265</width>
       <label>#MPEI.Translation.ReleaseDate.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
     </control>
@@ -212,7 +212,7 @@
       <posX>591</posX>
       <posY>250</posY>
       <width>457</width>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#MPE.Selected.ReleaseDate</label>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -226,7 +226,7 @@
       <width>265</width>
       <label>#MPEI.Translation.Status.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
     </control>
@@ -236,7 +236,7 @@
       <posX>591</posX>
       <posY>282</posY>
       <width>457</width>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#(iif(eq(#MPE.Selected.Status,' '),'N/A','#MPE.Selected.Status'))</label>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -251,7 +251,7 @@
       <width>265</width>
       <label>#MPEI.Translation.Hits.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
     </control>
@@ -261,7 +261,7 @@
       <posX>591</posX>
       <posY>314</posY>
       <width>457</width>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#(iif(eq(#MPE.Selected.Hits,' '),'N/A','#MPE.Selected.Hits'))</label>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -276,7 +276,7 @@
       <width>265</width>
       <label>#MPEI.Translation.Compatibility.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
     </control>
@@ -286,7 +286,7 @@
       <posX>591</posX>
       <posY>346</posY>
       <width>457</width>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#(iif(eq(#MPE.Selected.CompatibleVersions,' '),'N/A','v#MPE.Selected.CompatibleVersions'))</label>
       <scrollStartDelaySec>5</scrollStartDelaySec>
@@ -302,7 +302,7 @@
       <width>265</width>
       <label>#MPEI.Translation.Rating.Label:</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <visible>!string.equals(#MPE.Selected.Rating,)</visible>
@@ -337,7 +337,7 @@
       <posX>832</posX>
       <posY>378</posY>
       <width>457</width>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#(div(cint(#MPE.Selected.Rating), cflt(2)))     #(string.format('({0:#,0} #MPEI.Translation.Votes.Label)',cint(#MPE.Selected.Votes)))</label>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -351,7 +351,7 @@
       <posY>445</posY>
       <width>655</width>
       <height>284</height>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#MPE.Selected.Description</label>
       <animation effect="fade" time="250">WindowOpen</animation>

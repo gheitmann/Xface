@@ -14,7 +14,7 @@
     </control>
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1366</width>
       <height>56</height>
       <texture>Bararea2.png</texture>
@@ -148,7 +148,7 @@
     <control>
       <description>Status label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>7</posX>
       <posY>740</posY>
       <label>#status</label>

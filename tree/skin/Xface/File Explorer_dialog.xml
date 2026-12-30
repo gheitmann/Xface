@@ -20,7 +20,7 @@
       <posY>259</posY>
       <width>733</width>
       <height>299</height>
-      <texture>menu.png</texture>
+      texturemenu.pngmenu.png
     </control>
     <control>
       <description>dialog Heading</description>
@@ -30,7 +30,7 @@
       <posY>295</posY>
       <width>733</width>
       <label>-</label>
-      <font>Menutitle</font>
+      <font>font12</font>
       <textcolor>fff5deb3</textcolor>
       <align>center</align>
     </control>

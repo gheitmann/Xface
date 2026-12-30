@@ -169,7 +169,7 @@
     <control>
       <description>Time</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>512</posX>
       <posY>182</posY>
       <label>142</label>

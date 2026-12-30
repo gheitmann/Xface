@@ -28,7 +28,7 @@
       <posY>103</posY>
       <width>1354</width>
       <height>638</height>
-      <texture>panel_tv.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -81,7 +81,7 @@
       <width>384</width>
       <height>302</height>
       <textcolor>ffcccccc</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <label>#MPE.Selected.Description</label>
       <visible>Control.HasFocus(50)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -130,7 +130,7 @@
         <id>1</id>
         <width>1366</width>
         <height>768</height>
-        <texture>semi_trans_back_hidden_menu.png</texture>
+        texturesemi_trans_back_hidden_menu.pngsemi_trans_back_hidden_menu.png
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="450">visible</animation>
         <animation effect="fade" time="400">hidden</animation>
@@ -156,7 +156,7 @@
         <posX>83</posX>
         <posY>71</posY>
         <label>#header.label</label>
-        <font>fontB16</font>
+        <font>font16</font>
         <textcolor>393939</textcolor>
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="0">WindowClose</animation>

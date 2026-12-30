@@ -18,7 +18,7 @@
         <control>
             <type>label</type>
             <description>Header Label</description>
-            <id>1</id>
+            <id>0</id>
             <posX>64</posX>
             <posY>29</posY>
             <label>Radio Time</label>
@@ -41,7 +41,7 @@
         </control>
         <control>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>975</posX>
             <posY>192</posY>
             <width>361</width>
@@ -136,13 +136,13 @@
         <control>
             <description>play logo</description>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1067</posX>
             <posY>464</posY>
             <width>55</width>
             <height>55</height>
             <align>LEFT</align> 
-            <texture>play_enabled.png</texture>
+            textureplay_enabled.pngplay_enabled.png
             <animation effect="fade" time="70" reversible="false">visible</animation> 
         </control>        
         <control>

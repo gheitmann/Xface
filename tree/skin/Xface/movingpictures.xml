@@ -551,7 +551,7 @@ multiple view modes.
     <control>
       <description>Cover Art</description>
       <type>image</type>
-      <id>60</id>
+      <id>0</id>
       <posX>75</posX>
       <posY>76</posY>
       <width>276</width>
@@ -706,7 +706,7 @@ multiple view modes.
 
     <control>
       <type>imagelist</type>
-      <id>1001</id>
+      <id>0</id>
       <posX>579</posX>
       <posY>430</posY>
       <width>115</width>
@@ -988,7 +988,7 @@ multiple view modes.
 
      <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>374</posX>
       <posY>30</posY>
       <label>Moving Pictures</label>
@@ -1003,7 +1003,7 @@ multiple view modes.
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
      <posX>89</posX>
       <posY>4</posY>
       <width>220</width>

@@ -32,7 +32,7 @@
       <type>label</type>
       <posX>132</posX>
       <posY>73</posY>
-      <font>TitanLight16</font>
+      <font>font16</font>
       <textcolor>ffffffff</textcolor>
       <align>LEFT</align>
       <label>-</label>
@@ -43,7 +43,7 @@
       <type>label</type>
       <posX>1138</posX>
       <posY>73</posY>
-      <font>TitanLight16</font>
+      <font>font16</font>
       <textcolor>ffffffff</textcolor>
       <align>LEFT</align>
       <label>-</label>
@@ -54,7 +54,7 @@
       <type>label</type>
       <posX>854</posX>
       <posY>73</posY>
-      <font>TitanLight16</font>
+      <font>font16</font>
       <textcolor>ffffffff</textcolor>
       <align>LEFT</align>
       <label>-</label>

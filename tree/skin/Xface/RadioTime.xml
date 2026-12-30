@@ -17,7 +17,7 @@
     <control>
       <type>label</type>
       <description>Header Label</description>
-      <id>1</id>
+      <id>0</id>
       <posX>64</posX>
       <posY>29</posY>
       <label>Radio Time</label>
@@ -176,7 +176,7 @@
     </control>
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>83</posX>
       <posY>171</posY>
       <width>229</width>
@@ -200,7 +200,7 @@
     <control>
       <description>Meta label</description>
       <type>fadelabel</type>
-      <id>47</id>
+      <id>0</id>
       <posX>83</posX>
       <posY>471</posY>
       <width>379</width>
@@ -212,7 +212,7 @@
     <control>
       <description>Meta label</description>
       <type>fadelabel</type>
-      <id>47</id>
+      <id>0</id>
       <posX>83</posX>
       <posY>507</posY>
       <width>379</width>
