@@ -1,5 +1,13 @@
 # Xface for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/xface-skin
+- Original author(s): Harley
+- Licence: No licence information was published in the original extension listing; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Xface** skin (by Harley) to MediaPortal 1.39, x86 and
 x64. Xface is a 1366x768 skin with its Basic Home design and plugin window
 skins.
