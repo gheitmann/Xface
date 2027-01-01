@@ -16,9 +16,9 @@ skins.
 
 | Item | Value |
 |---|---|
-| Package | `Xface-1.0.2.3-MP139.mpe1`, 37,771,435 bytes, 1,769 files |
-| SHA-256 | `7fed48e2521bdbc6cb34777567de9504bb253836ae253ffa01502da366cfd68d` |
-| Version | 1.0.2.3 |
+| Package | `Xface-1.0.3.2-MP139.mpe1`, 37,778,252 bytes, 1,772 files |
+| SHA-256 | `c5072e063da1ae5dc51dfe9b4e8964c3b0d79016af8177ce679ee6d96c0ff10c` |
+| Version | 1.0.3.2 |
 | Source | Original Xface 1.9 NSIS installer (link_id=58) |
 | Static audit | 212 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by Xface, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is Xface using theme Skin default`; Basic Home renders full Xface dashboard (top control bar, clock/date, TV category, 3D icons, detail submenu); P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
